@@ -1,0 +1,566 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitra — Parental Controls</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="680f6f1fd2230d45===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#2E6B3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F0DC',
+        'on-success-container': '#143D1F',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#4D2C00',
+        'light-primary': '#33450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A5D23',
+        'light-on-primary-container': '#BED58E',
+        'light-secondary': '#AC3400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6B36',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#5A3059',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#744772',
+        'light-on-tertiary-container': '#F3BBED',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F1',
+        'light-on-background': '#1B1C17',
+        'light-surface': '#FBF9F1',
+        'light-surface-dim': '#DCDAD2',
+        'light-surface-bright': '#FBF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F4EC',
+        'light-surface-container': '#F0EEE6',
+        'light-surface-container-high': '#EAE8E0',
+        'light-surface-container-highest': '#E4E3DB',
+        'light-on-surface': '#1B1C17',
+        'light-surface-variant': '#E2E4D4',
+        'light-on-surface-variant': '#45483C',
+        'light-outline': '#76786B',
+        'light-outline-variant': '#C6C8B8',
+        'light-inverse-surface': '#30312C',
+        'light-inverse-on-surface': '#F3F1E9',
+        'light-inverse-primary': '#B8CF88',
+        'dark-primary': '#B8CF88',
+        'dark-on-primary': '#253600',
+        'dark-primary-container': '#4A5D23',
+        'dark-on-primary-container': '#BED58E',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1800',
+        'dark-secondary-container': '#B43700',
+        'dark-on-secondary-container': '#FFD8CC',
+        'dark-tertiary': '#EDB5E7',
+        'dark-on-tertiary': '#492149',
+        'dark-tertiary-container': '#744772',
+        'dark-on-tertiary-container': '#F3BBED',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13140F',
+        'dark-on-background': '#E4E3DB',
+        'dark-surface': '#13140F',
+        'dark-surface-dim': '#13140F',
+        'dark-surface-bright': '#393A34',
+        'dark-surface-container-lowest': '#0E0F0A',
+        'dark-surface-container-low': '#1B1C17',
+        'dark-surface-container': '#1F201B',
+        'dark-surface-container-high': '#2A2A25',
+        'dark-surface-container-highest': '#353530',
+        'dark-on-surface': '#E4E3DB',
+        'dark-surface-variant': '#45483C',
+        'dark-on-surface-variant': '#C6C8B8',
+        'dark-outline': '#8F9284',
+        'dark-outline-variant': '#45483C',
+        'dark-inverse-surface': '#E4E3DB',
+        'dark-inverse-on-surface': '#30312C',
+        'dark-inverse-primary': '#52652A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Mobile Top Header (Shell Parity) -->
+    <header class="lg:hidden sticky top-0 z-30 bg-light-surface-container-low border-b border-light-outline-variant/60 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">movie_filter</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface">Chitra</span>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-md">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+        <span>UA 13+</span>
+      </span>
+    </header>
+
+    <!-- Left Navigation Rail (Shell Parity) -->
+    <aside id="left-nav" class="hidden lg:flex flex-col justify-between w-60 shrink-0 min-h-screen bg-light-surface-container-low border-r border-light-outline-variant/60 p-gutter-md sticky top-0">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand -->
+        <div class="flex items-center justify-between px-gutter-sm pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_filter</span>
+            </span>
+            <div>
+              <span class="font-headline text-title-lg text-light-on-surface block leading-none">Chitra</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Living Room AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Family-Safe Status Pill -->
+        <div class="px-gutter-sm py-gutter-sm rounded-md bg-success-container text-on-success-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          <div class="min-w-0">
+            <span class="font-body text-label-md block">Strict Family-Safe</span>
+            <span class="font-body text-body-sm block opacity-90">India · Max UA 13+</span>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (Parental Controls Active) -->
+        <nav aria-label="Main navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+            <span>Home</span>
+          </a>
+          <a href="#discover" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+            <span>Discover</span>
+          </a>
+          <a href="../mood-selection/MoodSelection.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">mood</span>
+            <span>Mood Selection</span>
+          </a>
+          <a href="../ai-search/AISearchAssistant.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+            <span>Search</span>
+          </a>
+          <a href="#watchlist" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark</span>
+            <span>Watchlist</span>
+          </a>
+          <a href="#watch-history" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span>Watch History</span>
+          </a>
+          <a href="#notifications" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span>Notifications</span>
+            </span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-body text-label-sm tabular-nums">3</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            <span>My Profile</span>
+          </a>
+          <a href="#parental-controls" aria-current="page" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">shield_lock</span>
+              <span>Parental Controls</span>
+            </span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock_open</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Profile Footer -->
+      <div class="pt-gutter-md border-t border-light-outline-variant/60 flex items-center gap-gutter-sm px-gutter-xs">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIL9N99YCTbsnVxlc72qeH55w1vLirln-ptcgw_UmNuGg9i4l8F-MsJnbct5TkCwVkAviX_wct4KSwDx3Yx3iOUoW0tz-o144lsgmVNqQB4OZ3l_ibOLxI68BV4j4_sGJEMzX6KnStNjCpBMOd6dHj6pavtauV-_z8-gkxl7-Hy9YwNMSZ6J7chbMXKlTIc8lYshRdHpm9257KCA0pF84NlqJYDfwSJer-ljxm51i3DYsc3KdNdEx-" alt="Rohan and Priya family profile" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="80bcb3090a846faa===../../images/avatar_family.jpg">
+        <div class="min-w-0 flex-1">
+          <span class="font-body text-label-lg text-light-on-surface block">Rohan &amp; Priya</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant block">Family Viewing Mode</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Parental Controls Workspace -->
+    <main id="parental-controls" class="flex-1 min-w-0 px-gutter-md py-gutter-lg md:px-gutter-xl md:py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Header & PIN Lock Control -->
+      <section aria-labelledby="parental-heading" class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="inline-flex items-center gap-gutter-xs text-light-primary font-body text-label-md">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">admin_panel_settings</span>
+            <span>Parent PIN Verified · Session Active</span>
+          </div>
+          <h1 id="parental-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+            Parental Controls
+          </h1>
+          <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+            Manage child profiles, India CBFC age limits, restricted genres, blocked titles, and daily screen-time limits. Children cannot modify these rules.
+          </p>
+        </div>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" onclick="openPinModal()" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container font-body text-label-lg text-light-on-surface transition-colors">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">lock</span>
+            <span>Lock with PIN</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Family & Child Profiles -->
+      <section aria-labelledby="profiles-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2 id="profiles-heading" class="font-headline text-headline-md text-light-on-surface">Family &amp; Child Profiles</h2>
+          <button type="button" onclick="toggleAddProfile()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-md transition-colors">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">person_add</span>
+            <span>Add Child Profile</span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <!-- Aarav: Child Profile -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Aarav</h3>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Child · Age 7–12</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-md">UA 7+</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/40">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Daily Limit</span>
+                <select aria-label="Aarav daily screen time limit" class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-sm px-gutter-sm py-0.5 font-body text-label-sm text-light-on-surface">
+                  <option selected>1h 30m / day</option>
+                  <option>1h 00m / day</option>
+                  <option>45m / day</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Restrict Search</span>
+                <span class="font-body text-label-sm text-success">Locked ON</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Diya: Teen Profile -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Diya</h3>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Teen · Age 13–15</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-md">UA 13+</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/40">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Daily Limit</span>
+                <select aria-label="Diya daily screen time limit" class="bg-light-surface-container-low border border-light-outline-variant/60 rounded-sm px-gutter-sm py-0.5 font-body text-label-sm text-light-on-surface">
+                  <option selected>2h 00m / day</option>
+                  <option>1h 30m / day</option>
+                  <option>2h 30m / day</option>
+                </select>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Restrict Search</span>
+                <span class="font-body text-label-sm text-success">Locked ON</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Family Viewing Mode -->
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Living Room</h3>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Family Viewing Mode</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-md">UA 13+</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/40">
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Strict Safe Mode</span>
+                <span class="font-body text-label-sm text-success">Default ON</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Auto-Play Trailers</span>
+                <span class="font-body text-label-sm text-light-on-surface">Disabled</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Content Restrictions: Genres & Blocked Titles -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+
+        <!-- Restricted Genres -->
+        <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Restricted Genres</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Excluded across Child, Teen, and Family Viewing modes.</p>
+          </div>
+          <div id="restricted-genres" class="flex flex-wrap gap-gutter-xs">
+            <span class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-md text-light-on-surface">
+              <span>Horror</span>
+              <button type="button" onclick="this.parentElement.remove()" aria-label="Remove Horror restriction" class="w-5 h-5 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-md text-light-on-surface">
+              <span>Graphic Crime</span>
+              <button type="button" onclick="this.parentElement.remove()" aria-label="Remove Graphic Crime restriction" class="w-5 h-5 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-md text-light-on-surface">
+              <span>Adult Comedy</span>
+              <button type="button" onclick="this.parentElement.remove()" aria-label="Remove Adult Comedy restriction" class="w-5 h-5 rounded-full hover:bg-light-surface-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </span>
+            <span class="inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-body text-label-md text-light-on-surface">
+              <span>Explicit Substance Use</span>
+              <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">lock</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- Block Individual Titles -->
+        <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-md text-light-on-surface">Blocked Titles</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Titles hidden from search and recommendations for kids.</p>
+          </div>
+          <form id="block-title-form" class="flex items-center gap-gutter-xs">
+            <input id="block-title-input" type="text" aria-label="Enter title name to block" placeholder="Enter movie or series title..." class="flex-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-xs font-body text-body-sm text-light-on-surface placeholder:text-light-on-surface-variant">
+            <button type="submit" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-md shrink-0">Block</button>
+          </form>
+          <ul id="blocked-titles-list" class="flex flex-col gap-gutter-xs">
+            <li class="flex items-center justify-between bg-light-surface-container-lowest rounded-sm px-gutter-md py-gutter-xs border border-light-outline-variant/40">
+              <span class="font-body text-body-sm text-light-on-surface">Mirzapur (A · Blocked)</span>
+              <button type="button" onclick="this.parentElement.remove()" class="font-body text-label-sm text-light-secondary hover:underline">Unblock</button>
+            </li>
+            <li class="flex items-center justify-between bg-light-surface-container-lowest rounded-sm px-gutter-md py-gutter-xs border border-light-outline-variant/40">
+              <span class="font-body text-body-sm text-light-on-surface">Sacred Games (A · Blocked)</span>
+              <button type="button" onclick="this.parentElement.remove()" class="font-body text-label-sm text-light-secondary hover:underline">Unblock</button>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+      <!-- Pending Approvals & Child Watch History -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+
+        <!-- Approve or Reject Recommendations -->
+        <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Approval Queue</h2>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-warning-container text-on-warning-container font-body text-label-sm">1 Pending</span>
+          </div>
+          <div id="approval-card" class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-surface">Spider-Man: Across the Spider-Verse</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Requested by Aarav · UA 13+ (Above UA 7+ limit)</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="handleApproval(&#39;Approved for Aarav&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Approve</button>
+              <button type="button" onclick="handleApproval(&#39;Rejected — exceeds UA 7+ limit&#39;)" class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-body text-label-md">Reject</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review Child Watch History -->
+        <div class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Child Watch History</h2>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li class="bg-light-surface-container-lowest rounded-sm px-gutter-md py-gutter-sm border border-light-outline-variant/40 flex items-center justify-between">
+              <div>
+                <span class="font-body text-title-md text-light-on-surface block">Paddington 2</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Aarav · Dec 4, 2026 · Prime Video</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">U · Safe</span>
+            </li>
+            <li class="bg-light-surface-container-lowest rounded-sm px-gutter-md py-gutter-sm border border-light-outline-variant/40 flex items-center justify-between">
+              <div>
+                <span class="font-body text-title-md text-light-on-surface block">12th Fail</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Diya · Dec 3, 2026 · JioHotstar</span>
+              </div>
+              <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">U · Safe</span>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+    </main>
+
+    <!-- Right Sticky Rail: Safety Engine Audit & Notification Rules -->
+    <aside class="w-full xl:w-80 shrink-0 bg-light-surface-container-low border-t xl:border-t-0 xl:border-l border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Safety Verification Engine -->
+      <section aria-labelledby="engine-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="engine-heading" class="font-headline text-title-lg text-light-on-surface">Safety Engine Status</h2>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-light-on-surface">Independent Guardrail</span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Enforced</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant">
+            No popularity score, user rating, or promotion can override age and safety restrictions. Unverified titles are automatically excluded.
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant/40 flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant">Unverified Blocked</span>
+            <span class="font-body text-label-md text-light-primary tabular-nums">14 this week</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parent Notification Controls -->
+      <section aria-labelledby="parent-notif-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="parent-notif-heading" class="font-headline text-title-lg text-light-on-surface">Parent Alerts</h2>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-sm">
+          <label class="flex items-center justify-between gap-gutter-sm cursor-pointer">
+            <span class="font-body text-body-sm text-light-on-surface">Blocked search alerts</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between gap-gutter-sm cursor-pointer pt-gutter-xs border-t border-light-outline-variant/40">
+            <span class="font-body text-body-sm text-light-on-surface">Screen-time limit reached</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+          <label class="flex items-center justify-between gap-gutter-sm cursor-pointer pt-gutter-xs border-t border-light-outline-variant/40">
+            <span class="font-body text-body-sm text-light-on-surface">Weekly watch digest</span>
+            <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+          </label>
+        </div>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <!-- PIN Lock Modal -->
+  <div id="pin-modal" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex items-center justify-center p-gutter-md">
+    <div class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant p-gutter-xl max-w-sm w-full shadow-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-light-primary text-[24px]" aria-hidden="true">lock</span>
+        <h2 class="font-headline text-headline-md text-light-on-surface">Parental PIN Lock</h2>
+      </div>
+      <p class="font-body text-body-sm text-light-on-surface-variant">Enter your 4-digit parent PIN to unlock parental settings. Children cannot bypass this screen.</p>
+      <input id="pin-input" type="password" maxlength="4" aria-label="Enter 4-digit parent PIN" placeholder="••••" class="w-full text-center tracking-widest rounded-full bg-light-surface-container-low border border-light-outline-variant py-gutter-sm font-headline text-title-lg">
+      <div class="flex items-center justify-end gap-gutter-sm">
+        <button type="button" onclick="closePinModal()" class="px-gutter-lg py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-md">Unlock</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openPinModal() {
+      document.getElementById('pin-modal').classList.remove('hidden');
+    }
+    function closePinModal() {
+      document.getElementById('pin-input').value = '';
+      document.getElementById('pin-modal').classList.add('hidden');
+    }
+    function toggleAddProfile() {
+      alert('Child profile wizard ready: Choose Child (7–12), Teen (13–15), or Young Adult (16–17).');
+    }
+    function handleApproval(statusText) {
+      const card = document.getElementById('approval-card');
+      card.innerHTML = `<p class="font-body text-body-md text-light-primary">${statusText}</p>`;
+    }
+    document.getElementById('block-title-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const input = document.getElementById('block-title-input');
+      const val = input.value.trim();
+      if (!val) return;
+      const li = document.createElement('li');
+      li.className = 'flex items-center justify-between bg-light-surface-container-lowest rounded-sm px-gutter-md py-gutter-xs border border-light-outline-variant/40';
+      li.innerHTML = `<span class="font-body text-body-sm text-light-on-surface">${val} (Blocked)</span><button type="button" onclick="this.parentElement.remove()" class="font-body text-label-sm text-light-secondary hover:underline">Unblock</button>`;
+      document.getElementById('blocked-titles-list').appendChild(li);
+      input.value = '';
+    });
+  </script>
+
+
+</body></html>

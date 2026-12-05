@@ -1,0 +1,522 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chitra — Mood Selection</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="680f6f1fd2230d45===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#2E6B3E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F0DC',
+        'on-success-container': '#143D1F',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFE8C2',
+        'on-warning-container': '#4D2C00',
+        'light-primary': '#33450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4A5D23',
+        'light-on-primary-container': '#BED58E',
+        'light-secondary': '#AC3400',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD6B36',
+        'light-on-secondary-container': '#5D1900',
+        'light-tertiary': '#5A3059',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#744772',
+        'light-on-tertiary-container': '#F3BBED',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F1',
+        'light-on-background': '#1B1C17',
+        'light-surface': '#FBF9F1',
+        'light-surface-dim': '#DCDAD2',
+        'light-surface-bright': '#FBF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F4EC',
+        'light-surface-container': '#F0EEE6',
+        'light-surface-container-high': '#EAE8E0',
+        'light-surface-container-highest': '#E4E3DB',
+        'light-on-surface': '#1B1C17',
+        'light-surface-variant': '#E2E4D4',
+        'light-on-surface-variant': '#45483C',
+        'light-outline': '#76786B',
+        'light-outline-variant': '#C6C8B8',
+        'light-inverse-surface': '#30312C',
+        'light-inverse-on-surface': '#F3F1E9',
+        'light-inverse-primary': '#B8CF88',
+        'dark-primary': '#B8CF88',
+        'dark-on-primary': '#253600',
+        'dark-primary-container': '#4A5D23',
+        'dark-on-primary-container': '#BED58E',
+        'dark-secondary': '#FFB59D',
+        'dark-on-secondary': '#5D1800',
+        'dark-secondary-container': '#B43700',
+        'dark-on-secondary-container': '#FFD8CC',
+        'dark-tertiary': '#EDB5E7',
+        'dark-on-tertiary': '#492149',
+        'dark-tertiary-container': '#744772',
+        'dark-on-tertiary-container': '#F3BBED',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13140F',
+        'dark-on-background': '#E4E3DB',
+        'dark-surface': '#13140F',
+        'dark-surface-dim': '#13140F',
+        'dark-surface-bright': '#393A34',
+        'dark-surface-container-lowest': '#0E0F0A',
+        'dark-surface-container-low': '#1B1C17',
+        'dark-surface-container': '#1F201B',
+        'dark-surface-container-high': '#2A2A25',
+        'dark-surface-container-highest': '#353530',
+        'dark-on-surface': '#E4E3DB',
+        'dark-surface-variant': '#45483C',
+        'dark-on-surface-variant': '#C6C8B8',
+        'dark-outline': '#8F9284',
+        'dark-outline-variant': '#45483C',
+        'dark-inverse-surface': '#E4E3DB',
+        'dark-inverse-on-surface': '#30312C',
+        'dark-inverse-primary': '#52652A',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '260ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Outfit:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col lg:flex-row">
+
+    <!-- Mobile Top Header (Shell Parity) -->
+    <header class="lg:hidden sticky top-0 z-30 bg-light-surface-container-low border-b border-light-outline-variant/60 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="mobile-menu-btn" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 text-light-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">movie_filter</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface">Chitra</span>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-md">
+        <span class="material-symbols-outlined text-[14px]" aria-hidden="true">verified_user</span>
+        <span>UA 13+</span>
+      </span>
+    </header>
+
+    <!-- Left Navigation Rail (Shell Parity) -->
+    <aside id="left-nav" class="hidden lg:flex flex-col justify-between w-60 shrink-0 min-h-screen bg-light-surface-container-low border-r border-light-outline-variant/60 p-gutter-md sticky top-0">
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Brand -->
+        <div class="flex items-center justify-between px-gutter-sm pt-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-primary text-light-on-primary">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">movie_filter</span>
+            </span>
+            <div>
+              <span class="font-headline text-title-lg text-light-on-surface block leading-none">Chitra</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant">Living Room AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Family-Safe Status Pill -->
+        <div class="px-gutter-sm py-gutter-sm rounded-md bg-success-container text-on-success-container flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[18px] shrink-0" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          <div class="min-w-0">
+            <span class="font-body text-label-md block">Strict Family-Safe</span>
+            <span class="font-body text-body-sm block opacity-90">India · Max UA 13+</span>
+          </div>
+        </div>
+
+        <!-- Primary Navigation (Mood Selection Active) -->
+        <nav aria-label="Main navigation" class="flex flex-col gap-gutter-xs">
+          <a href="../home-dashboard/HomeDashboard.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+            <span>Home</span>
+          </a>
+          <a href="#discover" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+            <span>Discover</span>
+          </a>
+          <a href="#mood-selection" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mood</span>
+            <span>Mood Selection</span>
+          </a>
+          <a href="../ai-search/AISearchAssistant.html" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+            <span>Search</span>
+          </a>
+          <a href="#watchlist" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">bookmark</span>
+            <span>Watchlist</span>
+          </a>
+          <a href="#watch-history" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">history</span>
+            <span>Watch History</span>
+          </a>
+          <a href="#notifications" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+              <span>Notifications</span>
+            </span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-light-secondary text-light-on-secondary font-body text-label-sm tabular-nums">3</span>
+          </a>
+          <a href="#profile" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+            <span>My Profile</span>
+          </a>
+          <a href="#parental-controls" class="flex items-center justify-between px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shield_lock</span>
+              <span>Parental Controls</span>
+            </span>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">lock</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-on-surface font-body text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Profile Footer -->
+      <div class="pt-gutter-md border-t border-light-outline-variant/60 flex items-center gap-gutter-sm px-gutter-xs">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIL9N99YCTbsnVxlc72qeH55w1vLirln-ptcgw_UmNuGg9i4l8F-MsJnbct5TkCwVkAviX_wct4KSwDx3Yx3iOUoW0tz-o144lsgmVNqQB4OZ3l_ibOLxI68BV4j4_sGJEMzX6KnStNjCpBMOd6dHj6pavtauV-_z8-gkxl7-Hy9YwNMSZ6J7chbMXKlTIc8lYshRdHpm9257KCA0pF84NlqJYDfwSJer-ljxm51i3DYsc3KdNdEx-" alt="Rohan and Priya family profile" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="80bcb3090a846faa===../../images/avatar_family.jpg">
+        <div class="min-w-0 flex-1">
+          <span class="font-body text-label-lg text-light-on-surface block">Rohan &amp; Priya</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant block">Family Viewing Mode</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Mood Studio -->
+    <main id="mood-selection" class="flex-1 min-w-0 px-gutter-md py-gutter-lg md:px-gutter-xl md:py-gutter-xl flex flex-col gap-gutter-xl">
+
+      <!-- Header -->
+      <section aria-labelledby="mood-heading" class="flex flex-col gap-gutter-xs">
+        <h1 id="mood-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+          Mood Selection Studio
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">
+          Pick one or more moods below, or describe how you feel in your own words. Chitra blends your current mood with your watch history while keeping Strict Family-Safe Mode active.
+        </p>
+      </section>
+
+      <!-- Custom Natural-Language Mood Prompt Card -->
+      <section aria-label="Custom mood prompt" class="bg-light-surface-container-low rounded-lg border border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-light-on-surface">Describe your mood in plain words</h2>
+          <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">Family-Safe Filter Locked</span>
+        </div>
+
+        <form id="custom-mood-form" class="flex flex-col gap-gutter-md">
+          <textarea id="custom-mood-textarea" rows="2" aria-label="Describe your current mood or viewing request" placeholder="e.g. &#39;I had a stressful day. Suggest something relaxing.&#39; or &#39;I want an intelligent crime thriller without disturbing scenes.&#39;" class="w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-2 focus:ring-light-primary focus:border-light-primary"></textarea>
+
+          <!-- Context Controls -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <label class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs">
+                <span class="font-body text-label-sm text-light-on-surface-variant">Group:</span>
+                <select aria-label="Watching group" class="bg-transparent border-none p-0 pr-6 font-body text-label-md text-light-on-surface focus:ring-0">
+                  <option>Whole Family</option>
+                  <option>Couple</option>
+                  <option>Solo</option>
+                  <option>Kids &amp; Parents</option>
+                </select>
+              </label>
+              <label class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs">
+                <span class="font-body text-label-sm text-light-on-surface-variant">Time:</span>
+                <select aria-label="Available viewing time" class="bg-transparent border-none p-0 pr-6 font-body text-label-md text-light-on-surface focus:ring-0">
+                  <option>Any Duration</option>
+                  <option>Under 45 min</option>
+                  <option>Under 2 hours</option>
+                  <option>Weekend Series</option>
+                </select>
+              </label>
+            </div>
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-10 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container font-body text-label-lg transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-lg">Generate Mood Picks</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Example Prompts -->
+        <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant/40">
+          <span class="font-body text-body-sm text-light-on-surface-variant mr-1">Try:</span>
+          <button type="button" onclick="applyCustomPrompt(&#39;I had a stressful day. Suggest something relaxing.&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container font-body text-body-sm text-light-on-surface">
+            Stressful day → Relaxing
+          </button>
+          <button type="button" onclick="applyCustomPrompt(&#39;Intelligent crime thriller without disturbing scenes.&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container font-body text-body-sm text-light-on-surface">
+            Intelligent mystery, zero gore
+          </button>
+          <button type="button" onclick="applyCustomPrompt(&#39;I want an inspirational movie based on real events.&#39;)" class="px-gutter-sm py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant hover:bg-light-surface-container font-body text-body-sm text-light-on-surface">
+            Inspirational true story
+          </button>
+        </div>
+      </section>
+
+      <!-- All 12 Moods Grid -->
+      <section aria-labelledby="mood-grid-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="mood-grid-heading" class="font-headline text-headline-md text-light-on-surface">Choose from 12 Moods</h2>
+          <span id="selected-mood-label" class="font-body text-label-md text-light-primary">Selected: Relaxing / Feel-good</span>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+          <button type="button" data-mood-name="Happy / Excited" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">celebration</span>
+            <span class="font-headline text-title-md text-light-on-surface">Happy / Excited</span>
+          </button>
+          <button type="button" data-mood-name="Sad / Emotional" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">water_drop</span>
+            <span class="font-headline text-title-md text-light-on-surface">Sad / Emotional</span>
+          </button>
+          <button type="button" data-mood-name="Stressed / Tired" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">spa</span>
+            <span class="font-headline text-title-md text-light-on-surface">Stressed / Tired</span>
+          </button>
+          <button type="button" data-mood-name="Romantic" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">favorite</span>
+            <span class="font-headline text-title-md text-light-on-surface">Romantic</span>
+          </button>
+          <button type="button" data-mood-name="Motivational / Inspirational" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">emoji_events</span>
+            <span class="font-headline text-title-md text-light-on-surface">Motivational</span>
+          </button>
+          <button type="button" data-mood-name="Suspense / Mystery" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">psychology</span>
+            <span class="font-headline text-title-md text-light-on-surface">Suspense / Mystery</span>
+          </button>
+          <button type="button" data-mood-name="Comedy / Light-hearted" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">sentiment_very_satisfied</span>
+            <span class="font-headline text-title-md text-light-on-surface">Comedy</span>
+          </button>
+          <button type="button" data-mood-name="Adventure / Action" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">explore</span>
+            <span class="font-headline text-title-md text-light-on-surface">Adventure</span>
+          </button>
+          <button type="button" data-mood-name="Nostalgic" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-secondary" aria-hidden="true">history_edu</span>
+            <span class="font-headline text-title-md text-light-on-surface">Nostalgic</span>
+          </button>
+          <button type="button" data-mood-name="Family Entertainment" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">family_restroom</span>
+            <span class="font-headline text-title-md text-light-on-surface">Family</span>
+          </button>
+          <button type="button" data-mood-name="Educational / Informative" class="mood-tile p-gutter-md rounded-md bg-light-surface-container-lowest border border-light-outline-variant/60 hover:bg-light-surface-container text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px] text-light-primary" aria-hidden="true">school</span>
+            <span class="font-headline text-title-md text-light-on-surface">Educational</span>
+          </button>
+          <button type="button" data-mood-name="Relaxing / Feel-good" aria-pressed="true" class="mood-tile p-gutter-md rounded-md bg-light-primary text-light-on-primary text-left flex flex-col gap-gutter-xs transition-colors">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">self_improvement</span>
+            <span class="font-headline text-title-md">Relaxing</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Live Mood-Matched Results -->
+      <section aria-labelledby="mood-results-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 id="mood-results-heading" class="font-headline text-headline-md text-light-on-surface">Matched for Your Mood</h2>
+          <span class="font-body text-body-sm text-light-on-surface-variant">Safety Verified · India</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCrqGRQ5S_FanRZiEkC-Ev5LJKi5I7sNYiLV1P4mr1BUfJQpWDxkwCQVqLqSB0ldr8VsSXyTDsfTsm3DVOFAZph5vp4ty2CkGN0zcX-6lbA_sSw_4qZF2hnHxh6smV_xpDdP6EF28It2TUOkvfOYPVpczL42XpYC6VE00vt9-Zj6jlBGHX7K-Fv6XDom_blSyEWvgHAzmMTYCVDVmvdzjxFjZm5M1Ig4tROeDzaLAH0q8-ohF_JQruWRULW" alt="Panchayat village courtyard" class="w-full h-44 object-cover" data-stitch-original-src="944e1ee6eb34ead8===../../images/poster_panchayat.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Panchayat (Season 3)</h3>
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">U · 9.0 IMDb</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1">Prime Video · Hindi · 8 Episodes · Verified Dec 5, 2026</p>
+                <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">Calm pacing, warm village humour, and zero disturbing scenes—ideal for unwinding after a long day.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant/40">
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-primary hover:text-light-on-primary font-body text-label-sm transition-colors">Loved it</button>
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-surface-container-high font-body text-label-sm">Too slow</button>
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-surface-container-high font-body text-label-sm">Not interested</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-light-surface-container-lowest rounded-lg border border-light-outline-variant/60 overflow-hidden shadow-sm flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgJjWR57hLPlwk3SgiXEIs3ZBZrzIdWgQUmT2rY-71xt5AwlLBZ9YQ1Z6YRmCaLDyY-XkbOAMNHhRTI15abtj-M_xfcfljILKM4odLV29VdcwaIRZqkxYxbknTFRxrBz0JAYfZFLIj56hEp8K_54uCO6syXokYR-ATo2DbDTLBuR36ij7hyl6hjC-V8yaLYc3QkX7EbIwA_W8dTyBm85SI7W_7JqhWaRJyStk79oLHBeMrz7bOJjwH" alt="Gullak cozy veranda" class="w-full h-44 object-cover" data-stitch-original-src="f1db2245e00a6233===../../images/poster_gullak.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1 justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-gutter-xs">
+                  <h3 class="font-headline text-title-lg text-light-on-surface">Gullak (Season 4)</h3>
+                  <span class="px-gutter-sm py-0.5 rounded-full bg-success-container text-on-success-container font-body text-label-sm">U · 9.1 IMDb</span>
+                </div>
+                <p class="font-body text-body-sm text-light-on-surface-variant mt-1">SonyLIV · Hindi · 5 Episodes · Verified Dec 5, 2026</p>
+                <p class="font-body text-body-md text-light-on-surface-variant mt-gutter-sm">Nostalgic family moments that match your All-Time Favourites rewatch pattern.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant/40">
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-primary hover:text-light-on-primary font-body text-label-sm transition-colors">Loved it</button>
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-surface-container-high font-body text-label-sm">Too slow</button>
+                <button type="button" class="px-gutter-sm py-1 rounded-full bg-light-surface-container hover:bg-light-surface-container-high font-body text-label-sm">Not interested</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Right Sticky Rail: Smart Weekend Planner & Family Voting -->
+    <aside class="w-full xl:w-80 shrink-0 bg-light-surface-container-low border-t xl:border-t-0 xl:border-l border-light-outline-variant/60 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Smart Weekend Planner -->
+      <section aria-labelledby="planner-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="planner-heading" class="font-headline text-title-lg text-light-on-surface">Smart Weekend Planner</h2>
+          <span class="font-body text-label-sm text-light-primary">Fri–Sun</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-sm">
+          <div>
+            <span class="font-body text-label-sm text-light-secondary block">Friday Night · 2h</span>
+            <span class="font-headline text-title-md text-light-on-surface">Laapataa Ladies (UA 13+)</span>
+          </div>
+          <div class="pt-gutter-xs border-t border-light-outline-variant/40">
+            <span class="font-body text-label-sm text-light-primary block">Saturday Evening · 1.5h</span>
+            <span class="font-headline text-title-md text-light-on-surface">Paddington 2 (U)</span>
+          </div>
+          <div class="pt-gutter-xs border-t border-light-outline-variant/40">
+            <span class="font-body text-label-sm text-light-primary block">Sunday Afternoon · 2.5h</span>
+            <span class="font-headline text-title-md text-light-on-surface">12th Fail (U)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Family Voting -->
+      <section aria-labelledby="voting-heading" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 id="voting-heading" class="font-headline text-title-lg text-light-on-surface">Family Voting</h2>
+          <span class="font-body text-label-sm text-light-on-surface-variant">3 Votes</span>
+        </div>
+        <div class="bg-light-surface-container-lowest rounded-md border border-light-outline-variant/60 p-gutter-md flex flex-col gap-gutter-sm">
+          <p class="font-body text-body-sm text-light-on-surface-variant">Vote for tonight&#39;s family movie:</p>
+          <button type="button" onclick="castVote(this)" class="w-full text-left px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container hover:bg-light-surface-container-high flex items-center justify-between">
+            <span class="font-body text-label-md text-light-on-surface">Laapataa Ladies</span>
+            <span class="font-body text-label-sm text-light-primary tabular-nums">2 votes</span>
+          </button>
+          <button type="button" onclick="castVote(this)" class="w-full text-left px-gutter-md py-gutter-sm rounded-sm bg-light-surface-container hover:bg-light-surface-container-high flex items-center justify-between">
+            <span class="font-body text-label-md text-light-on-surface">The Wild Robot</span>
+            <span class="font-body text-label-sm text-light-primary tabular-nums">1 vote</span>
+          </button>
+        </div>
+      </section>
+
+    </aside>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.mood-tile').forEach(tile => {
+      tile.addEventListener('click', () => {
+        document.querySelectorAll('.mood-tile').forEach(t => {
+          t.setAttribute('aria-pressed', 'false');
+          t.classList.remove('bg-light-primary', 'text-light-on-primary');
+          t.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant/60');
+        });
+        tile.setAttribute('aria-pressed', 'true');
+        tile.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface', 'border', 'border-light-outline-variant/60');
+        tile.classList.add('bg-light-primary', 'text-light-on-primary');
+        document.getElementById('selected-mood-label').textContent = 'Selected: ' + tile.getAttribute('data-mood-name');
+      });
+    });
+
+    function applyCustomPrompt(text) {
+      document.getElementById('custom-mood-textarea').value = text;
+      document.getElementById('selected-mood-label').textContent = 'AI Prompt Active';
+    }
+
+    document.getElementById('custom-mood-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const val = document.getElementById('custom-mood-textarea').value.trim();
+      if (val) {
+        document.getElementById('selected-mood-label').textContent = 'Matched: "' + val.slice(0, 28) + (val.length > 28 ? '...' : '') + '"';
+      }
+    });
+
+    function castVote(btn) {
+      const countEl = btn.querySelector('span:last-child');
+      const current = parseInt(countEl.textContent, 10) || 1;
+      countEl.textContent = (current + 1) + ' votes';
+      btn.classList.add('ring-2', 'ring-light-primary');
+    }
+  </script>
+
+
+</body></html>
